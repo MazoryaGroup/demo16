@@ -1,0 +1,23 @@
+<svg width="206" height="96" viewBox="0 0 206 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_dd_45_466)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M18.8219 2H198.524V38.1363H201.762V2H205V71.0595L197.044 81.9138C196.515 81.4706 195.83 81.2033 195.082 81.2033C193.406 81.2033 192.048 82.5465 192.048 84.2033C192.048 85.2837 192.625 86.2307 193.492 86.7589L188.184 94H1V26.2511L1.02417 26.2807L18.8219 2ZM4.23804 42.8637H7.47613V91.2728H4.23804V42.8637ZM40.6526 5.44727V8.68727H176.257C176.7 9.80187 177.798 10.5909 179.082 10.5909C180.758 10.5909 182.117 9.24779 182.117 7.59094C182.117 5.93409 180.758 4.59094 179.082 4.59094C178.256 4.59094 177.507 4.91753 176.959 5.44727H40.6526ZM18.7838 31.5956C18.7838 33.2525 17.4251 34.5956 15.749 34.5956C14.073 34.5956 12.7142 33.2525 12.7142 31.5956C12.7142 29.9388 14.073 28.5956 15.749 28.5956C17.4251 28.5956 18.7838 29.9388 18.7838 31.5956ZM19.7838 86.2081C19.7838 87.865 18.4251 89.2081 16.749 89.2081C15.073 89.2081 13.7142 87.865 13.7142 86.2081C13.7142 84.5513 15.073 83.2081 16.749 83.2081C18.4251 83.2081 19.7838 84.5513 19.7838 86.2081Z" fill="#121218"/>
+</g>
+<defs>
+<filter id="filter0_dd_45_466" x="0" y="0" width="206" height="96" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="-1"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_45_466"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.45 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_45_466" result="effect2_dropShadow_45_466"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_45_466" result="shape"/>
+</filter>
+</defs>
+</svg>

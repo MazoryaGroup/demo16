@@ -1,0 +1,644 @@
+Uri: https://battlex.webflow.io/
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\index.htm
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/about
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\about.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/blog
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\blog.html
+Content Type: text/html
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66d56f27d06d32239fdede2f_32.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66d56f27d06d32239fdede2f_32.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66d56f2edb56d61b3d37b395_256.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66d56f2edb56d61b3d37b395_256.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/css/battlex.webflow.b4c8f0512.css
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\css\battlex.webflow.b4c8f0512.css
+Content Type: text/css
+
+.webflow.io/blog-post/coverage-of-upcoming-and-past-tournaments-highlights-and-results
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\blog-post\coverage-of-upcoming-and-past-tournaments-highlights-and-results.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/blog-post/reviews-and-recommendations-of-gaming-hardware-and-accessories
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\blog-post\reviews-and-recommendations-of-gaming-hardware-and-accessories.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/blog-post/top-10-emerging-trends-shaping-the-industry-in-2024
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\blog-post\top-10-emerging-trends-shaping-the-industry-in-2024.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/blog-post/top-strategies-for-dominating-this-years-tournaments
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\blog-post\top-strategies-for-dominating-this-years-tournaments.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/blog-post/updates-on-the-latest-trends-developments-in-the-gaming-industry
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\blog-post\updates-on-the-latest-trends-developments-in-the-gaming-industry.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/change-log
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\change-log.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/checkout
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\checkout.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/contact
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\contact.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/gamer/albert-flores
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\gamer\albert-flores.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/gamer/esther-howard
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\gamer\esther-howard.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/gamer/esther-howard-2
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\gamer\esther-howard-2.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/gamer/kristin-watson
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\gamer\kristin-watson.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/gamer/robert-fox
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\gamer\robert-fox.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/gamer/savannah-nguyen
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\gamer\savannah-nguyen.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/gamers
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\gamers.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/licenses
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\licenses.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/product/webocean-v1
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\product\webocean-v1.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/product/webocean-v2
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\product\webocean-v2.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/product/webocean-v3
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\product\webocean-v3.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/product/webocean-v4
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\product\webocean-v4.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/product/webocean-v5
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\product\webocean-v5.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/product/webocean-v6
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\product\webocean-v6.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/shop
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\shop.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/style-guide
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\style-guide.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/tournaments
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\tournaments.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/tournaments/call-of-duty-league
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\tournaments\call-of-duty-league.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/tournaments/international-clash-2024
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\tournaments\international-clash-2024.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/tournaments/major-championships
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\tournaments\major-championships.html
+Content Type: text/html
+
+Uri: https://battlex.webflow.io/tournaments/overwatch-league-grand
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\tournaments\overwatch-league-grand.html
+Content Type: text/html
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befb06b0d169d1bdb7d0_About Image-p-1080.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befb06b0d169d1bdb7d0_About Image-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befb06b0d169d1bdb7d0_About Image-p-500.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befb06b0d169d1bdb7d0_About Image-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befb06b0d169d1bdb7d0_About Image-p-800.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befb06b0d169d1bdb7d0_About Image-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befb06b0d169d1bdb7d0_About Image.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befb06b0d169d1bdb7d0_About Image.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befb2ee1b7e05dc5285d_Password Icon.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befb2ee1b7e05dc5285d_Password Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befb703281e2ef5122c8_Subtract04.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befb703281e2ef5122c8_Subtract04.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbb32c61daaaa94beb_Subtract03.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbb32c61daaaa94beb_Subtract03.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbb7f14e251bd2f897_Play Button.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbb7f14e251bd2f897_Play Button.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbbea7984c4af80873_Subtract02.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbbea7984c4af80873_Subtract02.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbbea7984c4af8087f_Cta Image.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbbea7984c4af8087f_Cta Image.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbc7cb8a539f08ceb3_Icon.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbc7cb8a539f08ceb3_Icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbe2dee3d3cee6f918_404.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbe2dee3d3cee6f918_404.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbe7ff4732a9202774_About Image02-p-1080.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbe7ff4732a9202774_About Image02-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbe7ff4732a9202774_About Image02-p-500.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbe7ff4732a9202774_About Image02-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbe7ff4732a9202774_About Image02-p-800.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbe7ff4732a9202774_About Image02-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbe7ff4732a9202774_About Image02.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbe7ff4732a9202774_About Image02.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbe7ff4732a9202791_Image 03-p-500.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbe7ff4732a9202791_Image 03-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbe7ff4732a9202791_Image 03.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbe7ff4732a9202791_Image 03.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befbfe3a56fff0482458_About Bg Image.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befbfe3a56fff0482458_About Bg Image.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befc0ac4df1a3dba7ff4_Blog Image06-p-1080.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befc0ac4df1a3dba7ff4_Blog Image06-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befc0ac4df1a3dba7ff4_Blog Image06-p-500.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befc0ac4df1a3dba7ff4_Blog Image06-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befc0ac4df1a3dba7ff4_Blog Image06-p-800.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befc0ac4df1a3dba7ff4_Blog Image06-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befc0ac4df1a3dba7ff4_Blog Image06.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befc0ac4df1a3dba7ff4_Blog Image06.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befcd320003d1a5ad1ce_Image 01-p-1080.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befcd320003d1a5ad1ce_Image 01-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befcd320003d1a5ad1ce_Image 01-p-500.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befcd320003d1a5ad1ce_Image 01-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befcd320003d1a5ad1ce_Image 01-p-800.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befcd320003d1a5ad1ce_Image 01-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befcd320003d1a5ad1ce_Image 01.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befcd320003d1a5ad1ce_Image 01.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befcd320003d1a5ad1ff_Blog Image03-p-1080.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befcd320003d1a5ad1ff_Blog Image03-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befcd320003d1a5ad1ff_Blog Image03-p-500.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befcd320003d1a5ad1ff_Blog Image03-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befcd320003d1a5ad1ff_Blog Image03-p-800.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befcd320003d1a5ad1ff_Blog Image03-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befcd320003d1a5ad1ff_Blog Image03.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befcd320003d1a5ad1ff_Blog Image03.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befce2dee3d3cee6fb80_Image 02-p-1080.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befce2dee3d3cee6fb80_Image 02-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befce2dee3d3cee6fb80_Image 02-p-500.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befce2dee3d3cee6fb80_Image 02-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befce2dee3d3cee6fb80_Image 02-p-800.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befce2dee3d3cee6fb80_Image 02-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9befce2dee3d3cee6fb80_Image 02.webp
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9befce2dee3d3cee6fb80_Image 02.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9db72ce02f7a19cf797cc_Logo .svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9db72ce02f7a19cf797cc_Logo .svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9ee8668f8cb7f1c015eda_Hero BG.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9ee8668f8cb7f1c015eda_Hero BG.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9eeaafe3a56fff0720ca3_Button Subtacrt.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9eeaafe3a56fff0720ca3_Button Subtacrt.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9efac0f4e4e92c4a4d7fb_Brand Logo01.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9efac0f4e4e92c4a4d7fb_Brand Logo01.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9efac492ae2e1162208d1_Brand Logo05.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9efac492ae2e1162208d1_Brand Logo05.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9efaca8e14500a8014e08_Brand Logo02.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9efaca8e14500a8014e08_Brand Logo02.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66c9efacd64a9db9e4adfa98_Brand Logo03.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66c9efacd64a9db9e4adfa98_Brand Logo03.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66ca00a35b6fbc5349db2d65_ImaGE.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66ca00a35b6fbc5349db2d65_ImaGE.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66ca010db170c5eccebe3947_Brand Bg.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66ca010db170c5eccebe3947_Brand Bg.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66ca01e7ce3c674916ce8b3d_Brand Logo04.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66ca01e7ce3c674916ce8b3d_Brand Logo04.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66ca2ac9086ca03929de7eef_Social link02.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66ca2ac9086ca03929de7eef_Social link02.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66ca2ac9a8e14500a835ae59_Social link01.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66ca2ac9a8e14500a835ae59_Social link01.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66ca33364043347f9a63a9c6_Team Image.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66ca33364043347f9a63a9c6_Team Image.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cadbb13f547651fd156a61_Tournament Icon 01.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cadbb13f547651fd156a61_Tournament Icon 01.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cadbb1ec92de3cf843f3fd_Tournament Icon 03.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cadbb1ec92de3cf843f3fd_Tournament Icon 03.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cadbb1fdfb4395bcade017_Tournament Icon 02.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cadbb1fdfb4395bcade017_Tournament Icon 02.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cae074d64a9db9e46d624e_Subtract05.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cae074d64a9db9e46d624e_Subtract05.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cafc3c65cc558df7cc902c_chevron-down.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cafc3c65cc558df7cc902c_chevron-down.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb3701f34eb80a039089d3_Social link04.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb3701f34eb80a039089d3_Social link04.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb3702ccc953215a9b237d_Social link03.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb3702ccc953215a9b237d_Social link03.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb42c50b23652ceaaea033_About Bg Image02.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb42c50b23652ceaaea033_About Bg Image02.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb456af34eb80a039c8d7e_Subtract06.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb456af34eb80a039c8d7e_Subtract06.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb493d60bf53fcde26c98f_About Image03-p-500.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb493d60bf53fcde26c98f_About Image03-p-500.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb493d60bf53fcde26c98f_About Image03-p-800.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb493d60bf53fcde26c98f_About Image03-p-800.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb493d60bf53fcde26c98f_About Image03.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb493d60bf53fcde26c98f_About Image03.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb493d6f2fa8f00128c4b9_About Image04-p-500.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb493d6f2fa8f00128c4b9_About Image04-p-500.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb493d6f2fa8f00128c4b9_About Image04-p-800.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb493d6f2fa8f00128c4b9_About Image04-p-800.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb493d6f2fa8f00128c4b9_About Image04.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb493d6f2fa8f00128c4b9_About Image04.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb642b7cd2271768463092_Mission Image.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb642b7cd2271768463092_Mission Image.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb64363d9513e783096537_Icon01.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb64363d9513e783096537_Icon01.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb6436609ab9d862bb8636_Icon 03.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb6436609ab9d862bb8636_Icon 03.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb69200df9a10f455aca1b_Subtract07.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb69200df9a10f455aca1b_Subtract07.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb692037b68a331188c3bd_Iocns04.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb692037b68a331188c3bd_Iocns04.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb6920639cb56c8211c0da_Iocns.5.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb6920639cb56c8211c0da_Iocns.5.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb69208408c438e53cd82f_Iocns06.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb69208408c438e53cd82f_Iocns06.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cb77f7003cd2098baa84f9_Subtacrt.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cb77f7003cd2098baa84f9_Subtacrt.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66cd76a6ed41e612e5c97fb1_Close.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66cd76a6ed41e612e5c97fb1_Close.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66d56f27d06d32239fdede2f_32.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66d56f27d06d32239fdede2f_32.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/66d56f2edb56d61b3d37b395_256.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\66d56f2edb56d61b3d37b395_256.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/670bf2c1216627270936b2cf_Hireus Image.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\670bf2c1216627270936b2cf_Hireus Image.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/670bf2c1216627270936b2f0_bxs_purchase-tag.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\670bf2c1216627270936b2f0_bxs_purchase-tag.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/670bf2c1216627270936b2fb_gridicons_help.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\670bf2c1216627270936b2fb_gridicons_help.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/670bf2c1216627270936b30d_x.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\670bf2c1216627270936b30d_x.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/css/battlex.webflow.b4c8f0512.css
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\css\battlex.webflow.b4c8f0512.css
+Content Type: text/css
+
+Uri: https://cdn.prod.website-files.com/66c977dacf8812f165687b80/js/webflow.2b8f81b24.js
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c977dacf8812f165687b80\js\webflow.2b8f81b24.js
+Content Type: text/javascript
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b3306edbb91f35b79f34_Blog Image05-p-1080.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b3306edbb91f35b79f34_Blog Image05-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b3306edbb91f35b79f34_Blog Image05-p-500.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b3306edbb91f35b79f34_Blog Image05-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b3306edbb91f35b79f34_Blog Image05-p-800.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b3306edbb91f35b79f34_Blog Image05-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b3306edbb91f35b79f34_Blog Image05.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b3306edbb91f35b79f34_Blog Image05.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b37fef411ecb7d45c7ed_Blog Image04-p-1080.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b37fef411ecb7d45c7ed_Blog Image04-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b37fef411ecb7d45c7ed_Blog Image04-p-500.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b37fef411ecb7d45c7ed_Blog Image04-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b37fef411ecb7d45c7ed_Blog Image04-p-800.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b37fef411ecb7d45c7ed_Blog Image04-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b37fef411ecb7d45c7ed_Blog Image04.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b37fef411ecb7d45c7ed_Blog Image04.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b58bd320003d1a522d76_Team Member Image06.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b58bd320003d1a522d76_Team Member Image06.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b79e5b68dbd4f5a1b9f2_Team Member Image05.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b79e5b68dbd4f5a1b9f2_Team Member Image05.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b808d320003d1a546769_Team Member Image04.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b808d320003d1a546769_Team Member Image04.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b859d2efa840f1d16697_Team Member Image03.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b859d2efa840f1d16697_Team Member Image03.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b8d51c4d550202dfe006_Team Member Image02.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b8d51c4d550202dfe006_Team Member Image02.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9b96cacc0d96c92e4ae36_Team Member Image01.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9b96cacc0d96c92e4ae36_Team Member Image01.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9ba17d2efa840f1d2f481_Team Image 07.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9ba17d2efa840f1d2f481_Team Image 07.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9ba2f1c4d550202e1029e_Team Image 05.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9ba2f1c4d550202e1029e_Team Image 05.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9bb33bea7984c4af42bac_Team Image 06.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9bb33bea7984c4af42bac_Team Image 06.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9bbb1c7cb8a539f05a0f8_Team Image 04.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9bbb1c7cb8a539f05a0f8_Team Image 04.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66c9bc59d2efa840f1d4dba7_Team Image 02.svg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66c9bc59d2efa840f1d4dba7_Team Image 02.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb76451238deea1b9327a5_Blog Image01-p-1080.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb76451238deea1b9327a5_Blog Image01-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb76451238deea1b9327a5_Blog Image01-p-500.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb76451238deea1b9327a5_Blog Image01-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb76451238deea1b9327a5_Blog Image01-p-800.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb76451238deea1b9327a5_Blog Image01-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb76451238deea1b9327a5_Blog Image01.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb76451238deea1b9327a5_Blog Image01.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb765ba5d1e75e4447c32a_Blog Image02-p-1080.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb765ba5d1e75e4447c32a_Blog Image02-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb765ba5d1e75e4447c32a_Blog Image02-p-500.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb765ba5d1e75e4447c32a_Blog Image02-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb765ba5d1e75e4447c32a_Blog Image02-p-800.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb765ba5d1e75e4447c32a_Blog Image02-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb765ba5d1e75e4447c32a_Blog Image02.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb765ba5d1e75e4447c32a_Blog Image02.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb7673609ab9d862ca09c3_Blog Image03-p-1080.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb7673609ab9d862ca09c3_Blog Image03-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb7673609ab9d862ca09c3_Blog Image03-p-500.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb7673609ab9d862ca09c3_Blog Image03-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb7673609ab9d862ca09c3_Blog Image03-p-800.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb7673609ab9d862ca09c3_Blog Image03-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb7673609ab9d862ca09c3_Blog Image03.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb7673609ab9d862ca09c3_Blog Image03.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb7684639cb56c821d2f76_Blog Image06-p-1080.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb7684639cb56c821d2f76_Blog Image06-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb7684639cb56c821d2f76_Blog Image06-p-500.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb7684639cb56c821d2f76_Blog Image06-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb7684639cb56c821d2f76_Blog Image06-p-800.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb7684639cb56c821d2f76_Blog Image06-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66cb7684639cb56c821d2f76_Blog Image06.jpg
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66cb7684639cb56c821d2f76_Blog Image06.jpg
+Content Type: image/jpeg
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66ccd90231802d2f9c1a0e45_Shop Image 01-p-500.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66ccd90231802d2f9c1a0e45_Shop Image 01-p-500.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66ccd90231802d2f9c1a0e45_Shop Image 01.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66ccd90231802d2f9c1a0e45_Shop Image 01.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66ccd924fbaca620f764c7e8_shop Image 02-p-500.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66ccd924fbaca620f764c7e8_shop Image 02-p-500.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66ccd924fbaca620f764c7e8_shop Image 02.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66ccd924fbaca620f764c7e8_shop Image 02.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66ccd95ea5b8b00d090658f5_Shop Image 03-p-500.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66ccd95ea5b8b00d090658f5_Shop Image 03-p-500.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66ccd95ea5b8b00d090658f5_Shop Image 03.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66ccd95ea5b8b00d090658f5_Shop Image 03.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66ccd9750acdd4645e34cbdf_Shop Image 04-p-500.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66ccd9750acdd4645e34cbdf_Shop Image 04-p-500.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66ccd9750acdd4645e34cbdf_Shop Image 04.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66ccd9750acdd4645e34cbdf_Shop Image 04.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66ccd9bd92b1fed4f7459d4c_Shop Image 05.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66ccd9bd92b1fed4f7459d4c_Shop Image 05.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/66c98a6af997505fdfaa7116/66ccd9d722ff950c4b5282b2_Shop Image 06.png
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\66c98a6af997505fdfaa7116\66ccd9d722ff950c4b5282b2_Shop Image 06.png
+Content Type: image/png
+
+Uri: https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=66c977dacf8812f165687b80
+File Name: d:\Downloaded Web Sites\battlex.webflow.io\js\jquery-3.5.1.min.dc5e7f18c8.js
+Content Type: application/javascript
+

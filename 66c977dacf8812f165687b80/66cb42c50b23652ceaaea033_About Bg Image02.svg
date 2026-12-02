@@ -1,0 +1,22 @@
+<svg width="818" height="491" viewBox="0 0 818 491" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M760.5 0H817.5V91L760.5 0Z" fill="#EF5814"/>
+<g style="mix-blend-mode:soft-light" filter="url(#filter0_f_45_456)">
+<path d="M761.5 5H812.236V86L761.5 5Z" fill="#FDB402"/>
+</g>
+<path d="M57.5 491H0.5V400L57.5 491Z" fill="#EF5814"/>
+<g style="mix-blend-mode:soft-light" filter="url(#filter1_f_45_456)">
+<path d="M56.5 486H5.76374V405L56.5 486Z" fill="#FDB402"/>
+</g>
+<defs>
+<filter id="filter0_f_45_456" x="757.5" y="1" width="58.7362" height="89" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_45_456"/>
+</filter>
+<filter id="filter1_f_45_456" x="1.76379" y="401" width="58.7362" height="89" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_45_456"/>
+</filter>
+</defs>
+</svg>
